@@ -34,20 +34,20 @@
       "signal_confidence": "0.60297397"
     }
   ],
-  "last_processed_4h": "2026-12-22T12:00:00+00:00",
+  "last_processed_4h": "2026-12-22T16:00:00+00:00",
   "last_signal": {
-    "candle_open_time": "2026-12-22T12:00:00+00:00",
+    "candle_open_time": "2026-12-22T16:00:00+00:00",
     "action": "HOLD",
-    "confidence": "0.54521377",
+    "confidence": "0.54084957",
     "reason": "close at or below EMA",
     "suppressed_reason": "TREND_FILTER",
-    "atr": "35.82009077",
-    "evaluated_at": "2026-12-22T16:45:18.773007+00:00"
+    "atr": "35.68080102",
+    "evaluated_at": "2026-12-22T21:57:15.885212+00:00"
   },
-  "last_price": "1473.66000000",
-  "last_price_at": "2026-12-22T16:45:18.771745+00:00",
+  "last_price": "1549.39000000",
+  "last_price_at": "2026-12-22T21:57:15.883961+00:00",
   "peak_equity": "200.05839473926000000",
   "status": "IDLE",
-  "updated_at": "2026-12-22T16:45:18.771745+00:00",
+  "updated_at": "2026-12-22T21:57:15.883961+00:00",
   "last_error": null
 }
