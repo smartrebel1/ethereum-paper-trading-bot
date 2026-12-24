@@ -17,6 +17,6 @@
   "trades": [],
   "status": "STOPPED",
   "connected_at": null,
-  "updated_at": "2026-12-23T21:20:56.346188+00:00",
+  "updated_at": "2026-12-24T02:06:44.371801+00:00",
   "last_error": "InvalidStatus: server rejected WebSocket connection: HTTP 451"
 }
